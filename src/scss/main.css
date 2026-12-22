@@ -67,6 +67,7 @@ canvas {
 
 .is-hidden {
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
 }
 
@@ -84,6 +85,7 @@ canvas {
   display: flex;
   align-items: center;
   justify-content: center;
+  z-index: 9999;
 }
 
 .header {
@@ -764,23 +766,19 @@ canvas {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: transparent;
+  background-color: white;
   border-radius: 20px;
   padding: 10px;
   border: none;
-  transition-property: background-color fill transform;
+  transition-property: transform, box-shadow;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 .recent__btn:hover {
-  background-color: #fff;
   transform: scale(1.5);
-}
-.recent__btn:hover .recent__icon {
-  fill: #000;
+  box-shadow: 0 0 13px 0 white;
 }
 .recent__icon {
-  fill: #fff;
   width: 30px;
   height: 30px;
 }
@@ -952,10 +950,104 @@ video {
   display: block;
   width: 80px;
   height: 1px;
-  background-color: #fff;
+  background-color: white;
 }
 @media screen and (min-width: 768px) {
   .contact__title {
     font-size: 30px;
   }
+}
+.contact__one {
+  text-align: center;
+}
+.contact__list {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.contact__instagram {
+  width: 40px;
+  height: 40px;
+}
+@media screen and (min-width: 768px) {
+  .contact__instagram {
+    width: 60px;
+    height: 60px;
+  }
+}
+.contact__telegram {
+  fill: rgb(8, 115, 186);
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+}
+@media screen and (min-width: 768px) {
+  .contact__telegram {
+    width: 60px;
+    height: 60px;
+  }
+}
+.contact__or {
+  font-weight: 700;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+.contact__button {
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  border-radius: 25px;
+  border: none;
+  transition: all 250ms;
+}
+.contact__button:active {
+  box-shadow: 0 0 13px white;
+  transform: scale(1.2);
+}
+
+label {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  background-color: rgb(62, 62, 62);
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+input:focus {
+  box-shadow: 0 0 13px white;
+  outline: none;
+}
+
+textarea {
+  background-color: rgb(62, 62, 62);
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  height: 200px;
+  resize: none;
+}
+
+textarea:focus {
+  box-shadow: 0 0 13px white;
+  outline: none;
+}
+
+#gradient {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
 }/*# sourceMappingURL=main.css.map */

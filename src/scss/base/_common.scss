@@ -19,6 +19,7 @@ canvas {
 
 .is-hidden {
   opacity: 0;
+   visibility: hidden;
   pointer-events: none;
 }
 .no-scroll {
@@ -26,7 +27,7 @@ canvas {
 }
 
 .backdrop{
-      position: fixed;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -35,4 +36,5 @@ canvas {
   display: flex;
   align-items: center;
   justify-content: center;
+    z-index: 9999;
 }
