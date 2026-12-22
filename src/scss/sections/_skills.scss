@@ -45,7 +45,10 @@
     padding: 20px;
     border-radius: 15px;
     width: 350px;
-    height: 250px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
   }
 
   &__item:nth-child(1) {
@@ -131,10 +134,13 @@
     --level: 80%;
   }
   &__bar-js {
-    --level: 75%;
+    --level: 80%;
   }
   &__bar-python {
     --level: 25%;
+  }
+  &__bar-react {
+    --level: 50%;
   }
 
   &__bar-bootstrap {
@@ -148,6 +154,9 @@
   }
   &__bar-figma {
     --level: 85%;
+  }
+   &__bar-npm {
+    --level: 75%;
   }
 
   &__bar-ps {

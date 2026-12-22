@@ -75,7 +75,7 @@ canvas {
 }
 
 .backdrop {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -579,7 +579,10 @@ canvas {
   padding: 20px;
   border-radius: 15px;
   width: 350px;
-  height: 250px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 .skills__item:nth-child(1) {
   background: linear-gradient(135deg, #ffe128 0%, #ff9b5c 30.21%, #ff8381 63.29%, #ff5489 100%);
@@ -639,10 +642,13 @@ canvas {
   --level: 80%;
 }
 .skills__bar-js {
-  --level: 75%;
+  --level: 80%;
 }
 .skills__bar-python {
   --level: 25%;
+}
+.skills__bar-react {
+  --level: 50%;
 }
 .skills__bar-bootstrap {
   --level: 80%;
@@ -655,6 +661,9 @@ canvas {
 }
 .skills__bar-figma {
   --level: 85%;
+}
+.skills__bar-npm {
+  --level: 75%;
 }
 .skills__bar-ps {
   --level: 70%;
